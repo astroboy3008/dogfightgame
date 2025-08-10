@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dogfight — HTML5</title>
+  <style>
+    html,body{height:100%;margin:0;background:#061022;display:flex;align-items:center;justify-content:center;font-family:Arial,Helvetica,sans-serif;color:#fff}
+    .wrap{width:900px;max-width:96vw;margin:24px auto;text-align:center}
+    canvas{background:#071327;border-radius:8px;box-shadow:0 6px 24px rgba(0,0,0,0.6);display:block;margin:0 auto}
+    .help{margin-top:12px;opacity:0.9}
+    a.button{display:inline-block;margin-top:10px;padding:8px 14px;background:#2B8CF3;color:#fff;border-radius:6px;text-decoration:none}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Dogfight — HTML5 (Open in Browser)</h1>
+    <canvas id="game" width="800" height="600"></canvas>
+    <div class="help">
+      <div>Controls: Arrow keys / WASD to move — Space to shoot — R to restart</div>
+      <div style="margin-top:8px">Score points by shooting enemies. Don't let them pass or collide with you!</div>
+      <a class="button" href="#" onclick="location.reload()">Reload</a>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
